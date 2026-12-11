@@ -10,7 +10,7 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=DaKsH121004&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/DaKsH121004)
 &nbsp;&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/daksh0821)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://linkedin.com/in/daksh0821)
 &nbsp;&nbsp;
 [![Gmail](https://img.shields.io/badge/Gmail-Hire%20Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Dakshpandit8076@gmail.com)
 &nbsp;&nbsp;
@@ -136,6 +136,7 @@ me.say_hi()
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ### 🤖 AI / ML Frameworks
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
@@ -162,7 +163,7 @@ me.say_hi()
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
 
 ### ☁️ Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
 ![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase)
 
@@ -196,22 +197,20 @@ me.say_hi()
 
 <div align="center">
 
-<table>
-<tr>
-<td>
-<img src="https://github-readme-stats.vercel.app/api?username=DaKsH121004&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=percentile" />
-</td>
-<td>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaKsH121004&layout=donut&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" />
-</td>
-</tr>
-</table>
+<!-- If these cards show "rate limit exceeded", deploy your own instance:
+     https://github.com/anuraghazra/github-readme-stats/blob/master/docs/readme.md
+     then replace the domain below with your own Vercel URL. -->
 
-</div>
+<a href="https://github.com/DaKsH121004">
+  <img height="170" alt="GitHub Stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=DaKsH121004&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=percentile" />
+</a>
+<a href="https://github.com/DaKsH121004">
+  <img height="170" alt="Top Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=DaKsH121004&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" />
+</a>
 
-<div align="center">
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=DaKsH121004&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&stroke=0D1117&currStreakNum=FFFFFF&sideNums=FFFFFF" width="60%"/>
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=DaKsH121004&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="60%"/>
 
 </div>
 
@@ -221,17 +220,17 @@ me.say_hi()
 
 <div align="center">
 
-<img src="https://github-contributor-stats.vercel.app/api?username=DaKsH121004&limit=5&theme=dark&combine_all_yearly_contributions=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="60%"/>
+<img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=DaKsH121004&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=DaKsH121004&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=FFD700&icon_color=FFD700&text_color=C9D1D9&custom_title=%F0%9F%8F%86%20Achievement%20Overview&rank_icon=github&show=prs_merged,prs_merged_percentage,discussions_started" width="50%"/>
+<img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=DaKsH121004&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" width="100%"/>
 
 </div>
 
@@ -241,7 +240,7 @@ me.say_hi()
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daksh%20Pandit-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/daksh0821)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daksh%20Kumar-0A66C2?style=for-the-badge)](https://linkedin.com/in/daksh0821)
 [![Email](https://img.shields.io/badge/Gmail-Dakshpandit8076@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Dakshpandit8076@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-DaKsH121004-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DaKsH121004)
 
@@ -260,7 +259,5 @@ me.say_hi()
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F2027,50:203A43,100:2C5364&section=footer" width="100%" />
 
 *"Engineering intelligence — where systems, data, and algorithms meet."*
-
-[![](https://visitcount.itsvg.in/api?id=DaKsH121004&icon=2&color=6)](https://visitcount.itsvg.in)
 
 </div>
